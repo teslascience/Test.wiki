@@ -7,5 +7,10 @@ c:\>Projects\Test>venv\Script\activate - активируем виртуальн
 <venv>c:\>Projects\Test>cd venv
 <venv>c:\>Projects\Test\venv>pip install Django - ставим Django в виртуальное окружение
 <venv>c:\>Projects\Test\venv>cd ..
-<venv>c:\>Projects\Test>mkdir project - создаем папку на одном уровне с виртуальным окружением (ВО), которую переименуем в тотале в src и будем ее использовать для хранения кода, файлов requirements.txt, .gitignore и .git, а также для пуша на github
-
+<venv>c:\>Projects\Test>mkdir project - создаем папку на одном уровне с виртуальным окружением (ВО) и будем ее использовать для хранения кода, файлов requirements.txt, .gitignore и .git, а также для пуша на github
+<venv>c:\>Projects\Test>cd project
+<venv>c:\>Projects\Test\project>django-admin startproject helloworld - создаем папку на одном уровне с .git, которую переименуем в тотале в src 
+<venv>c:\>Projects\Test\project>pip freeze > requirements.txt - создаем конфигурационный файл с информацией о ВО
+<venv>c:\>Projects\Test\project>git add .
+<venv>c:\>Projects\Test\project>git commit -m "комментарий к загрузке"
+<venv>c:\>Projects\Test\project>git push
