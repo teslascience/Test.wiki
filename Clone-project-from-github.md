@@ -5,6 +5,6 @@ c:\>Project\Test\project>cd..
 c:\>Project\Test>virtualenv venv (создаем произвольное ВО на компе)
 c:\>Project\Test>venv\Scripts\activate (активируем ВО)
 <venv>c:\>Project\Test>cd venv 
-<venv>c:\>Project\Test\venv>pip install -r c:\>Project\Test\project\requirements.txt
+<venv>c:\>Project\Test\venv>pip install -r c:\>Project\Test\project\requirements.txt (устанавливаем автоматически в ВО все пакеты прописанные в requirements)
 <venv>c:\>Project\Test\project>cd src
-<venv>c:\>Project\Test\project\src>python manage.py runserver
+<venv>c:\>Project\Test\project\src>python manage.py runserver (смотрим в браузере проект)
