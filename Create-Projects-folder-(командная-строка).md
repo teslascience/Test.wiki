@@ -16,3 +16,13 @@ c:\>Projects\Test>venv\Script\activate - активируем виртуальн
 <venv>c:\>Projects\Test\project>git add .
 <venv>c:\>Projects\Test\project>git commit -m "комментарий к загрузке"
 <venv>c:\>Projects\Test\project>git push -u origin master (для первого пуша, потом просто push)
+<venv>c:\>Projects\Test\project>git commit -m "комментарий к загрузке"
+<venv>c:\>Projects\Test\project>cd src
+<venv>c:\>Projects\Test\project\src>python manage.py runserver (смотрим в браузере)
+ctrl + c
+<venv>c:\>Projects\Test\project\src>python manage.py migrate
+<venv>c:\>Projects\Test\project\src>python manage.py createsuperuser
+name
+email
+pwd
+confirm pwd
