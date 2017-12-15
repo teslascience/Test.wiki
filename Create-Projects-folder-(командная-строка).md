@@ -15,4 +15,4 @@ c:\>Projects\Test>venv\Script\activate - активируем виртуальн
 <venv>c:\>Projects\Test\project>pip freeze > requirements.txt - создаем конфигурационный файл с информацией о ВО
 <venv>c:\>Projects\Test\project>git add .
 <venv>c:\>Projects\Test\project>git commit -m "комментарий к загрузке"
-<venv>c:\>Projects\Test\project>git push
+<venv>c:\>Projects\Test\project>git push -u origin master (для первого пуша, потом просто push)
